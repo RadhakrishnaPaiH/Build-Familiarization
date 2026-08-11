@@ -1,7 +1,7 @@
 import React from 'react'
 
 const ProductCard = React.memo(function ProductCard({product, onAdd}) {
-    const {id, name, price, category} = product;
+    const {name, price, category} = product;
     console.log("ProductCard Rendered");
   return (
     <>
